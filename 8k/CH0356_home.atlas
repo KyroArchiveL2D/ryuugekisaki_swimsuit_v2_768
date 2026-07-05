@@ -1,0 +1,741 @@
+CH0356_home.png
+size: 4096,4096
+filter:Linear,Linear
+scale:0.63
+B_Coat_01
+bounds: 3150,2634,1042,942
+offsets: 532,10,1582,1222
+rotate:90
+B_Coat_01a
+bounds: 1498,1042,1062,522
+offsets: 2,456,1266,978
+B_Coat_02
+bounds: 1270,438,414,536
+offsets: 78,438,948,974
+B_Coat_02a
+bounds: 2822,2366,584,418
+offsets: 362,134,948,974
+B_Hair_01
+bounds: 4000,2652,54,154
+offsets: 12,10,78,176
+B_Hair_02
+bounds: 4,616,268,356
+offsets: 10,10,288,374
+B_Hair_03
+bounds: 692,3944,120,78
+offsets: 6,10,134,94
+B_Hair_04
+bounds: 3584,3536,78,24
+offsets: 8,10,96,42
+B_Hair_05
+bounds: 842,88,236,330
+offsets: 8,10,250,346
+rotate:90
+B_Hair_06
+bounds: 3470,982,284,402
+offsets: 10,10,304,418
+rotate:90
+B_Hair_07
+bounds: 3066,1196,390,404
+offsets: 2,0,394,404
+Boat
+bounds: 2130,2360,1662,688
+offsets: 0,0,2522,908
+rotate:90
+Boat2
+bounds: 3870,734,222,332
+offsets: 0,226,1210,558
+Boat3
+bounds: 1558,810,882,280
+offsets: 328,0,1210,558
+Boat_a
+bounds: 4,1584,1062,580
+offsets: 552,0,1614,580
+rotate:270
+Chair_01
+bounds: 1670,646,608,160
+offsets: 0,4,616,168
+Chair_02
+bounds: 1100,104,284,310
+offsets: 6,6,294,324
+Chair_03
+bounds: 470,1646,250,190
+offsets: 168,304,1242,898
+Chair_03a
+bounds: 976,1636,472,348
+offsets: 956,1446,2486,1794
+Chair_03b
+bounds: 536,226,450,294
+offsets: 828,152,1776,1282
+Chair_03c
+bounds: 1484,2412,138,150
+offsets: 2,450,1776,1282
+Chair_03d
+bounds: 3212,1942,880,908
+offsets: 896,126,1776,1282
+rotate:180
+Coat_Leg
+bounds: 3358,3376,236,230
+offsets: 2,4,246,238
+F_Hair_01
+bounds: 1996,2328,140,166
+offsets: 12,12,164,190
+F_Hair_02
+bounds: 806,1036,186,204
+offsets: 8,8,206,224
+F_Hair_03
+bounds: 166,3740,282,392
+offsets: 6,12,302,418
+rotate:90
+F_Hair_04
+bounds: 1658,476,210,428
+offsets: 10,4,232,446
+rotate:90
+F_Hair_05
+bounds: 4,134,274,400
+offsets: 12,10,296,420
+F_Hair_06
+bounds: 132,4,318,458
+offsets: 12,10,346,482
+rotate:270
+F_Hair_07
+bounds: 4,1382,192,544
+offsets: 8,10,212,570
+F_Hair_08
+bounds: 2088,1708,378,370
+offsets: 6,8,390,388
+Face
+bounds: 696,1946,706,762
+offsets: 14,16,732,846
+Flush
+bounds: 1714,1974,462,304
+offsets: 12,6,478,320
+Fx_Fog_03
+bounds: 4,2556,2228,1466
+offsets: 2,176,2444,1980
+Glass_01
+bounds: 672,148,346,428
+offsets: 8,12,362,444
+rotate:90
+Glass_02
+bounds: 1200,138,286,258
+offsets: 6,6,300,272
+Glass_03
+bounds: 1620,496,168,350
+offsets: 6,4,182,362
+rotate:90
+Groin
+bounds: 1280,2304,272,292
+offsets: 10,8,292,308
+Hair_Accessory
+bounds: 992,2806,272,256
+offsets: 10,6,292,270
+Hair_Shadow_01
+bounds: 526,2076,126,160
+offsets: 4,2,140,170
+Hair_Shadow_02
+bounds: 1820,3028,184,130
+offsets: 8,10,200,148
+Hair_Shadow_03
+bounds: 1792,3070,104,82
+offsets: 10,10,124,102
+Hair_Shadow_04
+bounds: 4,3770,104,252
+offsets: 8,10,122,270
+Hair_Shadow_05
+bounds: 3090,666,146,206
+offsets: 8,10,166,226
+Hair_Shadow_06
+bounds: 2188,2902,96,90
+offsets: 10,10,116,110
+Hair_Shadow_07
+bounds: 1982,2954,204,182
+offsets: 6,10,220,202
+Hair_Shadow_08
+bounds: 3916,2474,168,228
+offsets: 8,8,186,246
+Hair_Shadow_09
+bounds: 4018,2744,74,172
+offsets: 10,10,94,192
+Hair_Shadow_10
+bounds: 4,1236,116,222
+offsets: 8,8,132,240
+Halo
+bounds: 3420,3600,652,422
+offsets: 6,0,662,432
+Head
+bounds: 1378,1602,914,794
+offsets: 0,4,914,802
+rotate:90
+L_Arm
+bounds: 1914,356,568,658
+offsets: 54,158,628,822
+rotate:90
+L_Armpit
+bounds: 2144,2324,206,162
+offsets: 6,6,218,178
+L_Calf
+bounds: 560,1246,1044,828
+offsets: 8,8,1058,846
+rotate:180
+L_Coat_01
+bounds: 2676,258,708,292
+offsets: 6,6,718,306
+L_Coat_02
+bounds: 3398,1368,740,694
+offsets: 6,4,754,706
+rotate:90
+L_Coat_03
+bounds: 304,468,500,372
+offsets: 4,10,512,382
+L_Coat_04
+bounds: 2560,808,1040,554
+offsets: 0,6,1042,564
+rotate:180
+L_Coat_05
+bounds: 2396,534,888,676
+offsets: 6,4,894,682
+L_Coat_06
+bounds: 946,976,752,442
+offsets: 6,8,764,456
+rotate:180
+L_Ear
+bounds: 3306,3916,128,106
+offsets: 8,10,142,126
+L_Eye_01_01
+bounds: 3942,3172,150,158
+offsets: 12,14,176,182
+L_Eye_01_02
+bounds: 3486,3784,44,52
+offsets: 14,16,70,80
+L_Eye_02_01
+bounds: 3970,3618,122,114
+offsets: 6,6,136,134
+L_Eye_02_02
+bounds: 546,3984,32,38
+offsets: 12,12,54,60
+L_Eye_03_01
+bounds: 1352,1516,132,128
+offsets: 12,6,146,144
+L_Eye_03_02
+bounds: 4,3980,38,42
+offsets: 12,8,60,64
+L_Eye_04_01
+bounds: 1502,3196,110,106
+offsets: 12,12,134,132
+L_Eye_04_02
+bounds: 3434,3922,28,38
+offsets: 12,12,50,62
+L_Eyebrow_01
+bounds: 1616,3212,268,166
+offsets: 10,16,284,194
+L_Eyebrow_02
+bounds: 188,3884,224,138
+offsets: 14,16,252,166
+L_Eyebrow_03
+bounds: 592,3466,216,140
+offsets: 10,12,236,162
+L_Eyebrow_04
+bounds: 1614,1068,258,162
+offsets: 14,14,284,190
+L_Eyebrow_05
+bounds: 2968,432,214,130
+offsets: 14,14,236,154
+L_Eyebrow_06
+bounds: 1886,1896,222,132
+offsets: 10,12,240,152
+L_Eyebrow_07
+bounds: 1110,3856,256,166
+offsets: 14,16,282,194
+L_Eyelid_01
+bounds: 2784,456,198,130
+offsets: 8,10,208,148
+L_Eyelid_02
+bounds: 3458,3892,200,130
+offsets: 8,10,208,148
+L_Eyelid_03
+bounds: 196,1534,200,140
+offsets: 6,4,208,148
+L_Eyelid_04
+bounds: 1114,3048,194,132
+offsets: 8,8,208,148
+L_Eyelid_05
+bounds: 786,638,196,134
+offsets: 8,10,208,148
+L_Foot
+bounds: 2788,1244,298,250
+offsets: 4,60,304,310
+L_Hair_01
+bounds: 3378,926,256,430
+offsets: 12,8,278,446
+rotate:90
+L_Hair_02
+bounds: 3548,130,260,406
+offsets: 6,12,278,418
+rotate:90
+L_Hair_03
+bounds: 1072,736,258,238
+offsets: 10,12,280,254
+L_Hair_04
+bounds: 3836,140,256,586
+offsets: 8,8,272,602
+L_Hair_05
+bounds: 2316,84,206,412
+offsets: 10,8,226,430
+rotate:90
+L_T_Eyebrow_01
+bounds: 756,3608,214,68
+offsets: 14,14,242,98
+L_T_Eyebrow_02
+bounds: 1904,3428,176,72
+offsets: 12,10,200,94
+L_T_Eyebrow_03
+bounds: 756,3586,180,60
+offsets: 12,10,202,80
+L_T_Eyebrow_04
+bounds: 3646,3560,182,72
+offsets: 12,10,204,94
+L_T_Eyebrow_05
+bounds: 430,3500,178,74
+offsets: 14,8,202,94
+L_T_Eyebrow_06
+bounds: 356,3458,178,60
+offsets: 12,10,202,80
+L_Thigh
+bounds: 1934,1356,888,364
+offsets: 8,6,902,374
+L_White
+bounds: 2928,724,204,148
+offsets: 4,0,208,148
+Mouse_01
+bounds: 164,3692,122,54
+offsets: 14,14,152,84
+Mouse_02
+bounds: 170,3846,78,38
+offsets: 12,12,104,60
+Mouse_03
+bounds: 3568,3506,80,36
+offsets: 12,10,100,58
+Mouse_04
+bounds: 3694,3966,114,56
+offsets: 16,18,142,84
+Mouse_05
+bounds: 908,3668,102,52
+offsets: 2,4,118,70
+Mouse_06
+bounds: 1116,3984,84,38
+offsets: 12,12,104,60
+Mouse_07
+bounds: 832,3636,94,44
+offsets: 10,6,106,60
+Mouse_08
+bounds: 1430,3982,92,40
+offsets: 2,12,106,62
+Mouse_09
+bounds: 3844,3872,76,38
+offsets: 2,4,88,52
+Mouse_10
+bounds: 194,3982,78,40
+offsets: 12,12,100,62
+Mouse_11
+bounds: 3592,3560,84,40
+offsets: 8,12,100,60
+Mouse_12
+bounds: 3398,3592,88,44
+offsets: 12,12,112,66
+Mouse_13
+bounds: 3686,3756,76,34
+offsets: 12,12,100,56
+Neck
+bounds: 2990,2730,196,200
+offsets: 8,8,210,212
+Nose
+bounds: 4064,3884,28,42
+offsets: 12,12,52,66
+R_Arm
+bounds: 4,300,428,404
+offsets: 116,30,554,442
+R_Calf
+bounds: 3130,966,702,962
+offsets: 2,6,710,974
+rotate:270
+R_Coat_01
+bounds: 130,1198,828,442
+offsets: 0,10,834,458
+R_Coat_01a
+bounds: 102,3312,206,452
+offsets: 6,6,220,464
+rotate:90
+R_Coat_02
+bounds: 574,560,812,680
+offsets: 0,0,1394,946
+R_Coat_02a
+bounds: 3582,562,836,510
+offsets: 902,664,1742,1184
+rotate:90
+R_Coat_03
+bounds: 4,728,522,482
+offsets: 6,10,530,498
+R_Coat_04
+bounds: 2822,2134,308,364
+offsets: 4,2,316,372
+R_Ear
+bounds: 2832,3728,66,170
+offsets: 10,8,88,188
+R_Eye_01_01
+bounds: 2148,3862,118,160
+offsets: 16,14,148,180
+R_Eye_01_02
+bounds: 3946,3970,32,52
+offsets: 16,16,64,80
+R_Eye_02_01
+bounds: 3754,3776,90,116
+offsets: 10,6,112,130
+R_Eye_02_02
+bounds: 3186,3982,26,40
+offsets: 12,12,50,64
+R_Eye_03_01
+bounds: 2822,3892,106,130
+offsets: 4,12,122,150
+R_Eye_03_02
+bounds: 2930,3976,32,46
+offsets: 12,12,54,66
+R_Eye_04_01
+bounds: 4,3662,82,110
+offsets: 12,8,108,132
+R_Eye_04_02
+bounds: 178,3888,24,34
+offsets: 8,10,42,52
+R_Eyebrow_01
+bounds: 122,1298,204,186
+offsets: 12,12,226,210
+R_Eyebrow_02
+bounds: 438,1074,192,146
+offsets: 14,14,220,172
+R_Eyebrow_03
+bounds: 3780,3878,170,144
+offsets: 8,10,188,162
+R_Eyebrow_04
+bounds: 3632,2828,198,176
+offsets: 12,14,226,202
+R_Eyebrow_05
+bounds: 1072,2714,164,148
+offsets: 12,10,188,166
+R_Eyebrow_06
+bounds: 2106,1646,166,134
+offsets: 8,12,186,158
+R_Eyebrow_07
+bounds: 3422,306,200,168
+offsets: 14,14,226,194
+R_Eyelid_01
+bounds: 560,3876,134,146
+offsets: 10,10,148,156
+R_Eyelid_02
+bounds: 130,3166,136,146
+offsets: 10,10,148,156
+R_Eyelid_03
+bounds: 1556,1168,136,142
+offsets: 10,10,148,156
+R_Eyelid_04
+bounds: 3130,2190,130,138
+offsets: 10,8,148,156
+R_Eyelid_05
+bounds: 3962,2116,130,144
+offsets: 8,4,148,156
+R_Foot
+bounds: 338,2202,364,354
+offsets: 8,6,380,366
+R_Hair_01
+bounds: 1700,1048,116,348
+offsets: 12,12,134,370
+rotate:90
+R_Hair_02
+bounds: 3238,166,506,652
+offsets: 6,8,516,666
+rotate:270
+R_Hair_04
+bounds: 4,68,152,278
+offsets: 12,8,176,300
+R_Hair_05
+bounds: 3550,422,156,322
+offsets: 6,6,168,334
+R_Hair_06
+bounds: 3730,3826,52,60
+offsets: 8,8,70,76
+R_Hair_07
+bounds: 108,3904,34,118
+offsets: 8,10,50,138
+R_Hair_08
+bounds: 3800,2702,292,492
+offsets: 4,4,302,502
+R_Hair_09
+bounds: 2148,3484,70,46
+offsets: 10,10,88,62
+R_Hair_10
+bounds: 4,2804,62,154
+offsets: 10,10,82,172
+R_Hair_11
+bounds: 1136,1852,268,188
+offsets: 8,10,282,206
+R_Hair_12
+bounds: 2200,202,212,326
+offsets: 10,8,236,348
+R_Hair_13
+bounds: 3484,128,362,458
+offsets: 10,8,378,468
+rotate:90
+R_Hair_14
+bounds: 2968,1148,180,302
+offsets: 8,10,198,316
+R_Hair_15
+bounds: 132,38,330,454
+offsets: 8,8,346,468
+rotate:270
+R_Hair_16
+bounds: 954,1810,132,170
+offsets: 10,8,150,186
+R_Hand
+bounds: 874,2712,186,140
+offsets: 8,8,200,156
+R_Index_01
+bounds: 2098,3948,48,74
+offsets: 8,8,66,92
+R_Index_02
+bounds: 3638,3940,64,82
+offsets: 10,10,82,102
+R_Index_03
+bounds: 3524,3812,56,80
+offsets: 10,6,74,96
+R_Ling_01
+bounds: 2196,3772,56,96
+offsets: 8,10,74,112
+R_Ling_02
+bounds: 3272,3944,60,76
+offsets: 10,8,80,92
+R_Ling_03
+bounds: 3416,3970,54,52
+offsets: 6,6,70,64
+R_Middle_01
+bounds: 4,3570,64,90
+offsets: 8,6,80,106
+R_Middle_02
+bounds: 4,3134,84,90
+offsets: 8,8,100,108
+R_Middle_03
+bounds: 416,3972,66,50
+offsets: 8,10,80,70
+R_Pinky_01
+bounds: 1044,3944,82,78
+offsets: 8,10,100,98
+R_Pinky_02
+bounds: 3110,3974,74,48
+offsets: 8,10,92,66
+R_T_Eyebrow_01
+bounds: 3554,3480,146,82
+offsets: 12,10,168,104
+R_T_Eyebrow_02
+bounds: 3386,3572,128,54
+offsets: 10,10,148,74
+R_T_Eyebrow_03
+bounds: 478,3404,126,68
+offsets: 8,8,144,86
+R_T_Eyebrow_04
+bounds: 408,3350,130,64
+offsets: 10,10,148,84
+R_T_Eyebrow_05
+bounds: 540,3406,126,66
+offsets: 10,8,144,82
+R_T_Eyebrow_06
+bounds: 288,3306,124,66
+offsets: 10,10,142,86
+R_Thigh
+bounds: 132,3460,562,982
+offsets: 8,8,578,996
+rotate:90
+R_Thumb_01
+bounds: 1336,3964,92,58
+offsets: 10,10,112,78
+R_Thumb_02
+bounds: 3216,3950,60,72
+offsets: 10,6,80,88
+R_Toe_01
+bounds: 2822,2768,146,132
+offsets: 14,8,172,152
+R_Toe_02
+bounds: 578,2438,128,118
+offsets: 10,12,150,142
+R_Toe_03
+bounds: 1702,2170,132,128
+offsets: 10,12,154,152
+R_Toe_04
+bounds: 2058,1808,130,148
+offsets: 10,12,146,172
+R_Toe_05
+bounds: 1696,3114,96,112
+offsets: 12,10,120,134
+R_White
+bounds: 4,2650,140,154
+offsets: 8,0,148,156
+Swimsuit_01
+bounds: 2260,376,520,448
+offsets: 2,6,530,464
+Swimsuit_02
+bounds: 1246,200,244,176
+offsets: 8,8,260,190
+Swimsuit_03
+bounds: 1860,1386,140,222
+offsets: 8,8,154,236
+Swimsuit_Shadow
+bounds: 2426,174,144,172
+offsets: 8,8,162,190
+Torso_01
+bounds: 2168,1818,804,738
+offsets: 0,4,806,742
+Torso_01a
+bounds: 2410,1718,236,174
+offsets: 0,8,242,192
+Torso_02
+bounds: 2754,1446,772,762
+offsets: 6,4,782,772
+rotate:270
+Torso_Shadow_02
+bounds: 3054,2316,122,104
+offsets: 8,0,136,114
+Torso_Shadow_03
+bounds: 3182,2708,98,122
+offsets: 2,6,106,134
+Torso_Shadow_04
+bounds: 3064,3994,46,28
+offsets: 8,8,60,44
+Umbrella_Panel
+bounds: 2822,2872,686,1150
+offsets: 6,1018,816,2168
+Umbrella_Panel_02
+bounds: 1196,2484,748,1322
+offsets: 176,0,932,2478
+rotate:90
+Umbrella_Rib_01
+bounds: 1764,3132,418,384
+offsets: 20,0,448,824
+Umbrella_Rib_01a
+bounds: 3210,366,382,478
+offsets: 8,338,448,824
+Umbrella_Rib_02
+bounds: 2306,142,322,740
+offsets: 8,0,338,740
+rotate:90
+Umbrella_Ring
+bounds: 1830,3336,98,84
+offsets: 10,10,118,100
+Umbrella_Top
+bounds: 4,3196,192,826
+offsets: 268,10,466,1538
+Umbrella_Top_02
+bounds: 1098,98,384,744
+offsets: 2,786,466,1538
+rotate:90
+Umbrella_Tube_01
+bounds: 700,128,1714,534
+offsets: 8,6,1728,548
+Umbrella_Tube_02
+bounds: 1552,226,754,252
+offsets: 6,6,768,268
+Umbrella_Tube_03
+bounds: 1348,1520,512,190
+offsets: 4,4,522,200
+
+CH0356_home_2.png
+size: 4096,2048
+filter:Linear,Linear
+scale:0.63
+BG1/Fx_Fog_01
+bounds: 4,4,2248,1770
+offsets: 10,1860,5162,3636
+BG1/Fx_Fog_02
+bounds: 1520,290,1836,1484
+offsets: 0,0,2064,1484
+
+CH0356_home_3.png
+size: 4096,2048
+filter:Linear,Linear
+scale:0.63
+BG2/BG_Ground_01
+bounds: 1240,4,1890,1338
+offsets: 2,0,1892,1346
+BG2/BG_Ground_02
+bounds: 2526,1146,1032,872
+offsets: 4,0,1036,880
+rotate:180
+BG2/Fx_Fog_04
+bounds: 738,4,1138,920
+offsets: 1358,640,2496,2252
+BG2/Fx_Fog_04a
+bounds: 2222,4,1254,824
+offsets: 322,1428,2496,2252
+rotate:180
+BG2/Fx_Fog_05
+bounds: 3682,1310,298,428
+offsets: 2,0,304,432
+BG2/Fx_Fog_06
+bounds: 3242,244,724,588
+offsets: 0,796,1744,1384
+rotate:90
+BG2/Fx_Fog_06a
+bounds: 3442,490,636,558
+offsets: 1106,4,1744,1384
+rotate:270
+BG2/River
+bounds: 4,92,2626,1952
+BG2/River_Reflection_01
+bounds: 2656,1162,996,648
+offsets: 2,0,998,648
+rotate:180
+BG2/River_Reflection_02
+bounds: 442,234,2190,1738
+offsets: 0,0,2234,1742
+rotate:180
+BG2/River_Reflection_03
+bounds: 3528,1612,432,442
+offsets: 4,0,436,442
+rotate:90
+BG2/River_Texture
+bounds: 2258,326,1500,982
+
+CH0356_home_4.png
+size: 4096,4096
+filter:Linear,Linear
+scale:0.63
+BG3/BG_Mountain_01
+bounds: 4,2228,2186,1624
+offsets: 0,0,2188,1626
+rotate:180
+BG3/BG_Mountain_02
+bounds: 4,3018,750,834
+offsets: 0,620,1598,1454
+BG3/BG_Mountain_02a
+bounds: 2936,3358,604,494
+offsets: 992,0,1598,1454
+BG3/BG_Mountain_03
+bounds: 4,1218,464,482
+offsets: 0,4,464,486
+BG3/BG_Mountain_04
+bounds: 692,3024,624,542
+BG3/BG_Mountain_05
+bounds: 748,3402,486,450
+offsets: 0,0,490,450
+BG3/BG_Sky_Halo_Screen
+bounds: 352,828,1364,1232
+offsets: 388,284,2770,2412
+BG3/FX_Fog_11
+bounds: 1628,1300,2464,2248
+BG3/Fx_Fog_07
+bounds: 2088,790,2004,1812
+offsets: 248,0,2696,2182
+rotate:180
+BG3/Fx_Fog_08
+bounds: 1916,4,2176,1844
+offsets: 126,314,2458,2158
+BG3/Fx_Fog_10
+bounds: 4,1566,3150,2286
+offsets: 138,0,3288,2286
+

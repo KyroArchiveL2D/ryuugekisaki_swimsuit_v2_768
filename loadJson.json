@@ -1,0 +1,128 @@
+{
+  "SettingModel": {
+    "version": 5,
+    "skel": "CH0356_home.skel",
+    "atlas": "CH0356_home.atlas",
+    "eyeTouch": "Touch_Me",
+    "idol": "Idle_01",
+    "x": 677,
+    "y": 817,
+    "scale": 0.45,
+    "angle": 0,
+    "bgmVolume": 0.1,
+    "talkVolume": 0.5,
+    "showTouch": false,
+    "panelDisplay": false,
+    "showTalkDialog": true,
+    "textX": 820,
+    "textY": 430,
+    "textSize": 20,
+    "autoTalk": 0,
+    "resolution": "2k",
+    "startAnimation": "Start_Idle_01",
+    "startScene": true,
+    "language": "Bahasa Indonesia"
+  },
+  "EventInfos" : [
+    {"BoneName": "Spine_03", "Width": 1500, "Height": 800, "Animations":
+    ["Talk_01_M","Talk_02_M","Talk_03_M","Talk_04_M","Talk_05_M"],
+	"AnimationIndex": 10, "TextIndex":  0, "ClickType" : "pointerdown", "EmptyAnimation": true},
+
+    {"BoneName": "fronthair_02b", "Width": 800, "Height": 500, "Animations":
+	["Pat_01_M"], 
+	"AnimationIndex": 20, "TextIndex":  0, "ClickType" :  "pointerdown", "EmptyAnimation": false}
+	
+  ],
+  "AnimationsTexts" : {
+  "中文": {
+      "CH0356_MemorialLobby_1_1": "如何，老师。",
+      "CH0356_MemorialLobby_1_2": "那曾如此色彩斑斓的景致——如今便是这副模样。",
+      "CH0356_MemorialLobby_1_3": "嗯，洗练得很呢。",
+      "CH0356_MemorialLobby_2_1": "河川、流水、雾霭、山峦……。",
+      "CH0356_MemorialLobby_2_2": "然后老师……唯独你映在妾身的眼中。",
+      "CH0356_MemorialLobby_3_1": "你的眼中又映着什么？",
+      "CH0356_MemorialLobby_3_2": "映着妾身，与这片景色……。",
+      "CH0356_MemorialLobby_3_3": "难道说……那本是示意此景的问候吗？",
+      "CH0356_MemorialLobby_4_1": "呵呵……可曾听过这样的逸闻？",
+      "CH0356_MemorialLobby_4_2": "仙女乘风——如羽毛般于空中飘舞。",
+      "CH0356_MemorialLobby_5_1": "闭上眼，深吸一口气吧，老师。",
+      "CH0356_MemorialLobby_5_2": "如此一来，在那里也——",
+      "CH0356_MemorialLobby_5_3": "或许也能感受到妾身哦？"
+    },
+    "日本語": {
+      "CH0356_MemorialLobby_1_1": "どうじゃ、先生。",
+      "CH0356_MemorialLobby_1_2": "あれほど色彩に溢れていた景観が――この通り。",
+      "CH0356_MemorialLobby_1_3": "うむ、洗練されたのう。",
+      "CH0356_MemorialLobby_2_1": "川、水、霧、山……。",
+      "CH0356_MemorialLobby_2_2": "そして先生……其方だけが妾の目に映っておる。",
+      "CH0356_MemorialLobby_3_1": "其方の目には何が映っておる？",
+      "CH0356_MemorialLobby_3_2": "妾とこの景色のなか……。",
+      "CH0356_MemorialLobby_3_3": "もしかして……それを示す挨拶、だったのか？",
+      "CH0356_MemorialLobby_4_1": "ふふっ……このような逸話を聞いたことはあるかのう？",
+      "CH0356_MemorialLobby_4_2": "仙女は風に乗り――羽のように空を舞うのだと。",
+      "CH0356_MemorialLobby_5_1": "目を閉じて息を吸い込んでみるのじゃ、先生。",
+      "CH0356_MemorialLobby_5_2": "そうすれば、そこにも――",
+      "CH0356_MemorialLobby_5_3": "妾を感じられるやもしれぬぞ？"
+    },
+    "English": {
+      "CH0356_MemorialLobby_1_1": "How is it, Sensei?",
+      "CH0356_MemorialLobby_1_2": "A landscape that was once so full of color... is now like this.",
+      "CH0356_MemorialLobby_1_3": "Mm, refined indeed.",
+      "CH0356_MemorialLobby_2_1": "Rivers, water, mist, mountains...",
+      "CH0356_MemorialLobby_2_2": "And Sensei... only you are reflected in my eyes.",
+      "CH0356_MemorialLobby_3_1": "What is reflected in your eyes?",
+      "CH0356_MemorialLobby_3_2": "Myself, within this scenery...",
+      "CH0356_MemorialLobby_3_3": "Could it be... that was a greeting to show this?",
+      "CH0356_MemorialLobby_4_1": "Hehe... Have you heard such an anecdote?",
+      "CH0356_MemorialLobby_4_2": "A celestial maiden rides the wind, dancing in the sky like a feather.",
+      "CH0356_MemorialLobby_5_1": "Close your eyes and take a deep breath, Sensei.",
+      "CH0356_MemorialLobby_5_2": "If you do, even there—",
+      "CH0356_MemorialLobby_5_3": "You may be able to feel me, perhaps?"
+    },
+    "Tiếng Việt": {
+      "CH0356_MemorialLobby_1_1": "Thấy sao, Sensei?",
+      "CH0356_MemorialLobby_1_2": "Quang cảnh từng tràn đầy sắc màu ấy——nay lại như thế này đây.",
+      "CH0356_MemorialLobby_1_3": "Ừm, thật là tinh tế.",
+      "CH0356_MemorialLobby_2_1": "Sông, nước, sương mù, núi non...",
+      "CH0356_MemorialLobby_2_2": "Và Sensei... chỉ mỗi mình thầy in bóng trong mắt thiếp.",
+      "CH0356_MemorialLobby_3_1": "Trong mắt thầy in bóng điều gì?",
+      "CH0356_MemorialLobby_3_2": "Bóng thiếp, trong khung cảnh này...",
+      "CH0356_MemorialLobby_3_3": "Chẳng lẽ... đó vốn là lời chào để biểu thị điều này sao?",
+      "CH0356_MemorialLobby_4_1": "Hê hê... Thầy đã từng nghe giai thoại như thế này chưa?",
+      "CH0356_MemorialLobby_4_2": "Tiên nữ cưỡi gió——bay múa trên không trung như một chiếc lông vũ.",
+      "CH0356_MemorialLobby_5_1": "Hãy nhắm mắt lại và hít một hơi thật sâu, Sensei.",
+      "CH0356_MemorialLobby_5_2": "Làm vậy, thì ngay cả ở đó——",
+      "CH0356_MemorialLobby_5_3": "Biết đâu thầy có thể cảm nhận được thiếp?"
+    },
+    "Русский": {
+      "CH0356_MemorialLobby_1_1": "Ну как вам, Сэнсэй?",
+      "CH0356_MemorialLobby_1_2": "Пейзаж, что когда-то был так полон красок... теперь стал таким.",
+      "CH0356_MemorialLobby_1_3": "Да, изысканно.",
+      "CH0356_MemorialLobby_2_1": "Реки, вода, туман, горы...",
+      "CH0356_MemorialLobby_2_2": "И Сэнсэй... лишь вы отражаетесь в моих глазах.",
+      "CH0356_MemorialLobby_3_1": "А что отражается в ваших глазах?",
+      "CH0356_MemorialLobby_3_2": "Я, среди этого пейзажа...",
+      "CH0356_MemorialLobby_3_3": "Может быть... это было приветствие, чтобы показать это?",
+      "CH0356_MemorialLobby_4_1": "Хе-хе... Слышали ли вы такое предание?",
+      "CH0356_MemorialLobby_4_2": "Небесная дева оседлала ветер — и танцует в небе, словно перо.",
+      "CH0356_MemorialLobby_5_1": "Закройте глаза и вдохните, Сэнсэй.",
+      "CH0356_MemorialLobby_5_2": "Если так, то даже там —",
+      "CH0356_MemorialLobby_5_3": "Возможно, вы сможете почувствовать меня?"
+    },
+    "Bahasa Indonesia": {
+      "CH0356_MemorialLobby_1_1": "Gimana, Sensei?",
+      "CH0356_MemorialLobby_1_2": "Pemandangan yang tadinya se-warna-warni itu... sekarang jadi kayak gini.",
+      "CH0356_MemorialLobby_1_3": "Hmm, keliatan estetik banget ya.",
+      "CH0356_MemorialLobby_2_1": "Sungai, air, kabut, gunung...",
+      "CH0356_MemorialLobby_2_2": "Dan Sensei... cuma kamu aja yang ada di mataku.",
+      "CH0356_MemorialLobby_3_1": "Kalau di matamu sendiri, lagi liat apa?",
+      "CH0356_MemorialLobby_3_2": "Aku, di tengah-tengah pemandangan ini...",
+      "CH0356_MemorialLobby_3_3": "Jangan-jangan... itu tadi kode buat nunjukin ini?",
+      "CH0356_MemorialLobby_4_1": "Hehe... pernah denger cerita kayak gini gak?",
+      "CH0356_MemorialLobby_4_2": "Katanya bidadari terbang kebawa angin—terus menari-nari di langit kayak sehelai bulu.",
+      "CH0356_MemorialLobby_5_1": "Coba merem terus tarik napas dalam-dalam deh, Sensei.",
+      "CH0356_MemorialLobby_5_2": "Biar di situ juga——",
+      "CH0356_MemorialLobby_5_3": "Kamu bisa ngerasain aku juga, kali ya?"
+    }
+  }
+}
